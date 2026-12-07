@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability
+    url: https://www.protez.jp/en/support/
+    about: Do not open an issue for a vulnerability. Use our contact form and choose "Report a vulnerability".
+  - name: 脆弱性の報告
+    url: https://www.protez.jp/support/
+    about: 脆弱性は Issues に投稿せず、お問合せフォームのご用件で「脆弱性の報告」を選んでご報告ください。
+  - name: Questions / ご質問
+    url: https://github.com/ProtezInc/protez-pass-feedback/discussions
+    about: Ask a question in Discussions. / ご質問は Discussions でお寄せください。

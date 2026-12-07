@@ -1,0 +1,43 @@
+name: Feature request / 機能のご要望
+description: Ask for something new in Protez Pass. / Protez Pass への機能のご要望をお送りください。
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What you write here is public. Do not write personal information, passwords, passphrases or keys, and do not attach screenshots that show them. To report a vulnerability, do not use this form: use our [contact form](https://www.protez.jp/en/support/) and choose "Report a vulnerability".
+
+        ここに書いた内容は公開されます。個人情報、パスワード、合言葉、鍵は書かないでください。それらが写ったスクリーンショットも添付しないでください。脆弱性はこのフォームではなく[お問合せフォーム](https://www.protez.jp/support/)のご用件で「脆弱性の報告」を選んでご報告ください。
+  - type: textarea
+    id: what
+    attributes:
+      label: What you want to do / やりたいこと
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why, and in what situation / その理由や場面
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / プラットフォーム
+      options:
+        - All / すべて
+        - iPhone (iOS)
+        - iPad (iPadOS)
+        - Mac (macOS)
+        - Windows
+        - Linux
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you send / 送信する前に
+      options:
+        - label: This request holds no personal information, passwords, passphrases, keys or other secrets, and it is not a vulnerability. / 個人情報、パスワード、合言葉、鍵などの秘密は書いていません。脆弱性の報告でもありません。
+          required: true

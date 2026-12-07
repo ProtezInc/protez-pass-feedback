@@ -1,0 +1,85 @@
+name: Bug report / 不具合の報告
+description: Report something in Protez Pass that does not work as it should. / Protez Pass の不具合を報告します。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What you write here is public. Do not write personal information, passwords, passphrases or keys, and do not attach screenshots that show them. To report a vulnerability, do not use this form: use our [contact form](https://www.protez.jp/en/support/) and choose "Report a vulnerability".
+
+        ここに書いた内容は公開されます。個人情報、パスワード、合言葉、鍵は書かないでください。それらが写ったスクリーンショットも添付しないでください。脆弱性はこのフォームではなく[お問合せフォーム](https://www.protez.jp/support/)のご用件で「脆弱性の報告」を選んでご報告ください。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / プラットフォーム
+      options:
+        - iPhone (iOS)
+        - iPad (iPadOS)
+        - Mac (macOS)
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / バージョン
+      description: |
+        The "Version" in the app's Settings. Three numbers are enough.
+
+        アプリの設定画面に表示される「バージョン」です。数字 3 つだけで結構です。
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build / ビルド
+      description: |
+        The characters after "Build" in the app's Settings.
+
+        アプリの設定画面の「ビルド」に表示される英数字です。
+      placeholder: "2ad6b42"
+    validations:
+      required: false
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version / OS のバージョン
+      placeholder: "iOS 26.1"
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened / 起きたこと
+      description: |
+        Write any error message exactly as shown.
+
+        エラーメッセージは表示のとおりにご記入ください。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen / 起きるまでの手順
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected / 本来どうなるはずだったか
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you send / 送信する前に
+      options:
+        - label: This report holds no personal information, passwords, passphrases, keys or other secrets, and it is not a vulnerability. / 個人情報、パスワード、合言葉、鍵などの秘密は書いていません。脆弱性の報告でもありません。
+          required: true
